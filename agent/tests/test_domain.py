@@ -198,3 +198,15 @@ def test_pricing_validates_options():
         build_quote(l_shape_island(), door_range="Nope")
     with pytest.raises(PricingError, match="nothing to price"):
         build_quote(empty_room())
+
+
+def test_design_version_is_monotonic_across_merges():
+    from kitchen.state import merge_design
+
+    parent = merge_design(None, {"room": {"width": 1}})
+    sub = merge_design(None, parent)  # sub-agent receives the parent's design
+    sub = merge_design(sub, {"items": []})
+    sub = merge_design(sub, {"items": [1]})
+    merged = merge_design(parent, sub)  # sub-agent result merged back
+    assert parent["version"] < sub["version"] < merged["version"]
+    assert merged["items"] == [1] and merged["room"] == {"width": 1}

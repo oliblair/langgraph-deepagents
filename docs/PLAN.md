@@ -55,7 +55,7 @@ what this use case needs without extra code:
 
 | Need | deepagents feature |
 |---|---|
-| Orchestrator that plans multi-step work | built-in `write_todos` planning tool (we stream todos to the UI) |
+| Orchestrator that plans multi-step work | `write_todos` via LangChain's `TodoListMiddleware`. deepagents 0.7 no longer adds it by default, so we add it explicitly and stream the todos to the UI. |
 | Specialist agents with their own prompts/tools | `subagents=[SubAgent(...)]` + built-in `task` tool, with context isolation |
 | Scratch space for briefs, notes, specs | virtual filesystem (`ls/read_file/write_file/edit_file`) with a pluggable `backend` |
 | Human sign-off (approve layout, accept quote) | `interrupt_on={...}` human-in-the-loop |
@@ -92,11 +92,10 @@ class KitchenDesign(BaseModel):
   mutation is validated: Pydantic checks, overlap and out-of-bounds checks.
 - Sub-agents get the tools for their own slice of the design, and the orchestrator
   sees everything.
-- **Phase 0 spike:** confirm that custom state keys a sub-agent updates are merged back
-  into the parent graph state (the sub-agent middleware passes non-excluded state keys
-  in and back out). Fallback if they aren't: keep the design as `/design/kitchen.json`
-  in the virtual filesystem and have the tools read and write it. The UI reads it from
-  `state.files`.
+- **Phase 0 spike: confirmed.** Sub-agents inherit `state_schema`, and the `design`
+  updates they make merge back into the parent graph state. `agent/tests/test_graph.py`
+  covers this. The reducer bumps `version` past both sides on every merge, so the UI can
+  always show the freshest copy, including a running sub-agent's working copy.
 
 Units are millimetres throughout. Origin is the top-left interior corner of the room.
 
@@ -297,7 +296,24 @@ The TS types are generated from the Pydantic models via JSON Schema.
 
 ---
 
-## 10. Open questions
+## 10. Decisions and status
+
+- Decided: Claude models (Opus orchestrator, Sonnet and Haiku specialists), Python
+  deepagents, UK market (mm, £, VAT), a mock catalogue, and a local-only demo.
+- **Done:** phases 0–4 and most of phase 5.
+  - Domain core with unit tests.
+  - Orchestrator and five sub-agents.
+  - Approval interrupt.
+  - Next.js UI with streamed sub-agent activity, the live floor plan, and QC and quote cards.
+  - Light and dark themes and a mobile layout.
+  - `KITCHEN_DEMO=1` replay mode for running without an API key.
+- **Next:**
+  - Run the three scripted conversations against the real models and tune the prompts.
+  - Generate the TS types from the Pydantic models. They are hand-written in `web/lib/types.ts` for now.
+  - Add a Playwright smoke test to the repo.
+  - Build the elevation and 3D views.
+
+## 11. Open questions (original)
 
 1. **Model provider:** Claude by default (Opus 5.5 orchestrator, Sonnet 5 and Haiku 4.5
    specialists). Is this OK, or do we need provider flexibility? deepagents is
