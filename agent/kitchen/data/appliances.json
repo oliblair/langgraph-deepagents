@@ -1,0 +1,855 @@
+{
+ "_note": "Mock catalogue: fictitious brands and prices for the proof of concept.",
+ "appliances": [
+  {
+   "sku": "HB-KV-IND60",
+   "category": "hob",
+   "brand": "Kelvin & Co",
+   "name": "60cm Induction Hob, 4 zones",
+   "tier": "value",
+   "width": 590,
+   "depth": 520,
+   "height": 55,
+   "price_gbp": 329,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "4 zones",
+    "boost"
+   ],
+   "requires": [
+    "32A"
+   ]
+  },
+  {
+   "sku": "HB-NH-IND80",
+   "category": "hob",
+   "brand": "Nordhaus",
+   "name": "80cm FlexiZone Induction Hob",
+   "tier": "mid",
+   "width": 780,
+   "depth": 520,
+   "height": 55,
+   "price_gbp": 749,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "flexi zones",
+    "pan detection",
+    "timer"
+   ],
+   "requires": [
+    "32A"
+   ]
+  },
+  {
+   "sku": "HB-AU-IND90",
+   "category": "hob",
+   "brand": "Aurum",
+   "name": "90cm Bridge Induction Hob",
+   "tier": "premium",
+   "width": 900,
+   "depth": 520,
+   "height": 55,
+   "price_gbp": 1499,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "5 zones",
+    "bridge",
+    "hob-to-hood link"
+   ],
+   "requires": [
+    "32A"
+   ]
+  },
+  {
+   "sku": "HB-AU-VENT83",
+   "category": "hob",
+   "brand": "Aurum",
+   "name": "83cm Venting Induction Hob (integrated downdraft)",
+   "tier": "premium",
+   "width": 830,
+   "depth": 520,
+   "height": 200,
+   "price_gbp": 2399,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "integrated extraction",
+    "no hood needed"
+   ],
+   "requires": [
+    "32A",
+    "vent"
+   ]
+  },
+  {
+   "sku": "HB-KV-GAS60",
+   "category": "hob",
+   "brand": "Kelvin & Co",
+   "name": "60cm Gas Hob, 4 burners",
+   "tier": "value",
+   "width": 580,
+   "depth": 510,
+   "height": 45,
+   "price_gbp": 249,
+   "installation": "built_in",
+   "fuel": "gas",
+   "energy_rating": null,
+   "features": [
+    "4 burners",
+    "cast iron pan supports"
+   ],
+   "requires": [
+    "gas"
+   ]
+  },
+  {
+   "sku": "HB-BR-GAS75",
+   "category": "hob",
+   "brand": "Brava",
+   "name": "75cm Gas-on-Glass Hob, 5 burners",
+   "tier": "mid",
+   "width": 750,
+   "depth": 520,
+   "height": 45,
+   "price_gbp": 549,
+   "installation": "built_in",
+   "fuel": "gas",
+   "energy_rating": null,
+   "features": [
+    "wok burner",
+    "flame failure"
+   ],
+   "requires": [
+    "gas"
+   ]
+  },
+  {
+   "sku": "OV-KV-SGL60",
+   "category": "oven",
+   "brand": "Kelvin & Co",
+   "name": "Single Multifunction Oven",
+   "tier": "value",
+   "width": 595,
+   "depth": 560,
+   "height": 595,
+   "price_gbp": 349,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": "A",
+   "features": [
+    "8 functions"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "OV-NH-PYRO60",
+   "category": "oven",
+   "brand": "Nordhaus",
+   "name": "Pyrolytic Single Oven",
+   "tier": "mid",
+   "width": 595,
+   "depth": 560,
+   "height": 595,
+   "price_gbp": 849,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": "A+",
+   "features": [
+    "pyrolytic cleaning",
+    "meat probe"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "OV-AU-STEAM60",
+   "category": "oven",
+   "brand": "Aurum",
+   "name": "Combi-Steam Single Oven",
+   "tier": "premium",
+   "width": 595,
+   "depth": 560,
+   "height": 595,
+   "price_gbp": 1799,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": "A+",
+   "features": [
+    "full steam",
+    "pyrolytic",
+    "app control"
+   ],
+   "requires": [
+    "16A"
+   ]
+  },
+  {
+   "sku": "OV-NH-DBLU60",
+   "category": "oven",
+   "brand": "Nordhaus",
+   "name": "Built-under Double Oven",
+   "tier": "mid",
+   "width": 595,
+   "depth": 560,
+   "height": 720,
+   "price_gbp": 749,
+   "installation": "built_under",
+   "fuel": "electric",
+   "energy_rating": "A",
+   "features": [
+    "two cavities",
+    "fits under counter"
+   ],
+   "requires": [
+    "32A"
+   ]
+  },
+  {
+   "sku": "OV-AU-CMW45",
+   "category": "oven",
+   "brand": "Aurum",
+   "name": "Compact Combination Microwave Oven",
+   "tier": "premium",
+   "width": 595,
+   "depth": 560,
+   "height": 455,
+   "price_gbp": 1199,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "microwave",
+    "grill",
+    "convection"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "OV-KV-MW38",
+   "category": "microwave",
+   "brand": "Kelvin & Co",
+   "name": "Built-in Microwave with Grill",
+   "tier": "value",
+   "width": 595,
+   "depth": 350,
+   "height": 382,
+   "price_gbp": 299,
+   "installation": "built_in",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "grill",
+    "20L"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "RC-BR-DF100",
+   "category": "range_cooker",
+   "brand": "Brava",
+   "name": "100cm Dual Fuel Range Cooker",
+   "tier": "mid",
+   "width": 1000,
+   "depth": 600,
+   "height": 900,
+   "price_gbp": 1899,
+   "installation": "freestanding",
+   "fuel": "dual",
+   "energy_rating": null,
+   "features": [
+    "2 ovens + grill",
+    "6 burners"
+   ],
+   "requires": [
+    "gas",
+    "32A"
+   ]
+  },
+  {
+   "sku": "RC-AU-IND110",
+   "category": "range_cooker",
+   "brand": "Aurum",
+   "name": "110cm Induction Range Cooker",
+   "tier": "premium",
+   "width": 1100,
+   "depth": 600,
+   "height": 900,
+   "price_gbp": 3299,
+   "installation": "freestanding",
+   "fuel": "electric",
+   "energy_rating": null,
+   "features": [
+    "3 ovens",
+    "5 induction zones"
+   ],
+   "requires": [
+    "32A"
+   ]
+  },
+  {
+   "sku": "EX-KV-CH60",
+   "category": "extractor",
+   "brand": "Kelvin & Co",
+   "name": "60cm Chimney Hood",
+   "tier": "value",
+   "width": 598,
+   "depth": 500,
+   "height": 700,
+   "price_gbp": 199,
+   "installation": "wall",
+   "fuel": "electric",
+   "energy_rating": "C",
+   "features": [
+    "3 speeds",
+    "recirc or ducted"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "EX-NH-CH90",
+   "category": "extractor",
+   "brand": "Nordhaus",
+   "name": "90cm Angled Chimney Hood",
+   "tier": "mid",
+   "width": 898,
+   "depth": 450,
+   "height": 900,
+   "price_gbp": 549,
+   "installation": "wall",
+   "fuel": "electric",
+   "energy_rating": "A",
+   "features": [
+    "touch controls",
+    "boost",
+    "ducted"
+   ],
+   "requires": [
+    "13A",
+    "vent"
+   ]
+  },
+  {
+   "sku": "EX-AU-ISL90",
+   "category": "extractor",
+   "brand": "Aurum",
+   "name": "90cm Island Hood",
+   "tier": "premium",
+   "width": 898,
+   "depth": 600,
+   "height": 800,
+   "price_gbp": 1299,
+   "installation": "island",
+   "fuel": "electric",
+   "energy_rating": "A",
+   "features": [
+    "ceiling mounted chain",
+    "hob-to-hood link"
+   ],
+   "requires": [
+    "13A",
+    "vent"
+   ]
+  },
+  {
+   "sku": "EX-NH-INT60",
+   "category": "extractor",
+   "brand": "Nordhaus",
+   "name": "Integrated Canopy Extractor (in wall unit)",
+   "tier": "mid",
+   "width": 560,
+   "depth": 300,
+   "height": 180,
+   "price_gbp": 349,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "B",
+   "features": [
+    "hidden in wall cupboard"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "EX-AU-CEIL120",
+   "category": "extractor",
+   "brand": "Aurum",
+   "name": "120cm Ceiling Extractor",
+   "tier": "premium",
+   "width": 1200,
+   "depth": 600,
+   "height": 300,
+   "price_gbp": 2199,
+   "installation": "ceiling",
+   "fuel": "electric",
+   "energy_rating": "A",
+   "features": [
+    "flush ceiling",
+    "remote control"
+   ],
+   "requires": [
+    "13A",
+    "vent"
+   ]
+  },
+  {
+   "sku": "FF-KV-INT5050",
+   "category": "fridge_freezer",
+   "brand": "Kelvin & Co",
+   "name": "Integrated 50/50 Fridge Freezer",
+   "tier": "value",
+   "width": 540,
+   "depth": 545,
+   "height": 1770,
+   "price_gbp": 499,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "E",
+   "features": [
+    "frost free"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "FF-NH-INT7030",
+   "category": "fridge_freezer",
+   "brand": "Nordhaus",
+   "name": "Integrated 70/30 Fridge Freezer",
+   "tier": "mid",
+   "width": 556,
+   "depth": 550,
+   "height": 1772,
+   "price_gbp": 899,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "D",
+   "features": [
+    "frost free",
+    "fresh drawer"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "FF-AU-INTCOL",
+   "category": "fridge_freezer",
+   "brand": "Aurum",
+   "name": "Integrated Column Fridge + Column Freezer (pair)",
+   "tier": "premium",
+   "width": 1120,
+   "depth": 560,
+   "height": 2130,
+   "price_gbp": 3899,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "C",
+   "features": [
+    "two tall columns",
+    "ice maker"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "FF-BR-AM91",
+   "category": "fridge_freezer",
+   "brand": "Brava",
+   "name": "American Style Fridge Freezer",
+   "tier": "mid",
+   "width": 910,
+   "depth": 700,
+   "height": 1790,
+   "price_gbp": 1299,
+   "installation": "freestanding",
+   "fuel": "electric",
+   "energy_rating": "E",
+   "features": [
+    "ice & water dispenser",
+    "plumbed"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "FF-KV-FS60",
+   "category": "fridge_freezer",
+   "brand": "Kelvin & Co",
+   "name": "Freestanding 60cm Fridge Freezer",
+   "tier": "value",
+   "width": 595,
+   "depth": 650,
+   "height": 1860,
+   "price_gbp": 429,
+   "installation": "freestanding",
+   "fuel": "electric",
+   "energy_rating": "D",
+   "features": [
+    "frost free"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "DW-KV-INT60",
+   "category": "dishwasher",
+   "brand": "Kelvin & Co",
+   "name": "Fully Integrated Dishwasher 60cm",
+   "tier": "value",
+   "width": 598,
+   "depth": 550,
+   "height": 818,
+   "price_gbp": 349,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "D",
+   "features": [
+    "13 place settings"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "DW-NH-INT60",
+   "category": "dishwasher",
+   "brand": "Nordhaus",
+   "name": "Fully Integrated Dishwasher 60cm, 3rd rack",
+   "tier": "mid",
+   "width": 598,
+   "depth": 550,
+   "height": 818,
+   "price_gbp": 649,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "B",
+   "features": [
+    "cutlery tray",
+    "44 dB"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "DW-AU-INT60",
+   "category": "dishwasher",
+   "brand": "Aurum",
+   "name": "Fully Integrated Dishwasher, AutoDose",
+   "tier": "premium",
+   "width": 598,
+   "depth": 550,
+   "height": 865,
+   "price_gbp": 1149,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "A",
+   "features": [
+    "auto dosing",
+    "41 dB",
+    "home connect"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "DW-KV-INT45",
+   "category": "dishwasher",
+   "brand": "Kelvin & Co",
+   "name": "Slimline Integrated Dishwasher 45cm",
+   "tier": "value",
+   "width": 448,
+   "depth": 550,
+   "height": 818,
+   "price_gbp": 379,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "E",
+   "features": [
+    "9 place settings"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "SK-KV-SS10",
+   "category": "sink",
+   "brand": "Kelvin & Co",
+   "name": "1.0 Bowl Stainless Inset Sink + Drainer",
+   "tier": "value",
+   "width": 580,
+   "depth": 500,
+   "height": 200,
+   "price_gbp": 129,
+   "installation": "inset",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "reversible drainer"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "SK-NH-SS15",
+   "category": "sink",
+   "brand": "Nordhaus",
+   "name": "1.5 Bowl Undermount Stainless Sink",
+   "tier": "mid",
+   "width": 760,
+   "depth": 450,
+   "height": 200,
+   "price_gbp": 349,
+   "installation": "undermount",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "undermount",
+    "half bowl"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "SK-AU-GR10",
+   "category": "sink",
+   "brand": "Aurum",
+   "name": "Large Single Bowl Granite Composite Sink",
+   "tier": "mid",
+   "width": 760,
+   "depth": 500,
+   "height": 210,
+   "price_gbp": 429,
+   "installation": "undermount",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "granite composite",
+    "integrated grooves"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "SK-BR-BUT80",
+   "category": "sink",
+   "brand": "Brava",
+   "name": "Ceramic Butler Sink 80cm",
+   "tier": "premium",
+   "width": 795,
+   "depth": 500,
+   "height": 250,
+   "price_gbp": 549,
+   "installation": "sit_on",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "fireclay",
+    "traditional"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "SK-AU-DBL",
+   "category": "sink",
+   "brand": "Aurum",
+   "name": "Double Bowl Undermount Sink",
+   "tier": "premium",
+   "width": 860,
+   "depth": 450,
+   "height": 200,
+   "price_gbp": 699,
+   "installation": "undermount",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "two equal bowls"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "TP-KV-MONO",
+   "category": "tap",
+   "brand": "Kelvin & Co",
+   "name": "Mono Mixer Tap",
+   "tier": "value",
+   "width": 0,
+   "depth": 0,
+   "height": 0,
+   "price_gbp": 89,
+   "installation": "deck",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "single lever"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "TP-NH-PULL",
+   "category": "tap",
+   "brand": "Nordhaus",
+   "name": "Pull-out Spray Mixer",
+   "tier": "mid",
+   "width": 0,
+   "depth": 0,
+   "height": 0,
+   "price_gbp": 229,
+   "installation": "deck",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "pull-out spray"
+   ],
+   "requires": [
+    "water"
+   ]
+  },
+  {
+   "sku": "TP-AU-BOIL",
+   "category": "tap",
+   "brand": "Aurum",
+   "name": "4-in-1 Boiling Water Tap",
+   "tier": "premium",
+   "width": 0,
+   "depth": 0,
+   "height": 0,
+   "price_gbp": 1199,
+   "installation": "deck",
+   "fuel": null,
+   "energy_rating": null,
+   "features": [
+    "boiling",
+    "filtered",
+    "hot/cold"
+   ],
+   "requires": [
+    "water",
+    "13A"
+   ]
+  },
+  {
+   "sku": "WC-NH-UC30",
+   "category": "wine_cooler",
+   "brand": "Nordhaus",
+   "name": "Under-counter Wine Cooler 30cm",
+   "tier": "mid",
+   "width": 295,
+   "depth": 570,
+   "height": 820,
+   "price_gbp": 599,
+   "installation": "under_counter",
+   "fuel": "electric",
+   "energy_rating": "G",
+   "features": [
+    "20 bottles",
+    "dual zone"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "WC-AU-UC60",
+   "category": "wine_cooler",
+   "brand": "Aurum",
+   "name": "Under-counter Wine Cooler 60cm",
+   "tier": "premium",
+   "width": 595,
+   "depth": 570,
+   "height": 820,
+   "price_gbp": 1149,
+   "installation": "under_counter",
+   "fuel": "electric",
+   "energy_rating": "G",
+   "features": [
+    "46 bottles",
+    "dual zone"
+   ],
+   "requires": [
+    "13A"
+   ]
+  },
+  {
+   "sku": "WM-KV-INT8",
+   "category": "washing_machine",
+   "brand": "Kelvin & Co",
+   "name": "Integrated Washing Machine 8kg",
+   "tier": "value",
+   "width": 596,
+   "depth": 545,
+   "height": 818,
+   "price_gbp": 449,
+   "installation": "integrated",
+   "fuel": "electric",
+   "energy_rating": "C",
+   "features": [
+    "8kg",
+    "1400 rpm"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  },
+  {
+   "sku": "WD-NH-FS9",
+   "category": "washing_machine",
+   "brand": "Nordhaus",
+   "name": "Freestanding Washer Dryer 9kg",
+   "tier": "mid",
+   "width": 597,
+   "depth": 600,
+   "height": 850,
+   "price_gbp": 649,
+   "installation": "freestanding",
+   "fuel": "electric",
+   "energy_rating": "D",
+   "features": [
+    "washer dryer"
+   ],
+   "requires": [
+    "13A",
+    "water"
+   ]
+  }
+ ]
+}

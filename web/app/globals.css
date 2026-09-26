@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ---------------------------------------------------------------------------
+   Design tokens
+   ------------------------------------------------------------------------- */
+:root {
+  --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", system-ui,
+    sans-serif;
+
+  --ink: #10131a;
+  --ink-2: #3b4250;
+  --ink-3: #6b7383;
+  --hairline: rgb(16 19 26 / 0.08);
+
+  /* Glass material */
+  --glass-fill-top: rgb(255 255 255 / 0.52);
+  --glass-fill-bottom: rgb(255 255 255 / 0.28);
+  --glass-fill-strong: rgb(255 255 255 / 0.72);
+  --glass-edge: rgb(255 255 255 / 0.75);
+  --glass-edge-soft: rgb(255 255 255 / 0.18);
+  --glass-shadow: 0 1px 1px rgb(16 19 26 / 0.04), 0 8px 24px -6px rgb(16 19 26 / 0.12),
+    0 30px 60px -20px rgb(16 19 26 / 0.18);
+  --glass-blur: 28px;
+  --glass-sat: 185%;
+  --specular: rgb(255 255 255 / 0.9);
+
+  /* Accents */
+  --accent: #2f6f5e; /* deep sage */
+  --accent-2: #5a9e87;
+  --accent-soft: rgb(47 111 94 / 0.14);
+  --accent-ink: #ffffff;
+  --warn: #c7771a;
+  --danger: #d0403a;
+  --ok: #2f8a5b;
+  --info: #3a6fd0;
+
+  /* Floor plan */
+  --plan-paper: rgb(255 255 255 / 0.62);
+  --plan-grid: rgb(16 19 26 / 0.05);
+  --plan-wall: #1d222c;
+  --plan-base: #dfe9e3;
+  --plan-base-stroke: #6d8f82;
+  --plan-tall: #b9d0c5;
+  --plan-appliance: #f3f4f6;
+  --plan-appliance-stroke: #7b8494;
+  --plan-island: #e8dccb;
+  --plan-island-stroke: #a3876a;
+  --plan-wallunit: #2f6f5e;
+  --plan-window: #6fb2e6;
+  --plan-dim: #7b8494;
+
+  /* Backdrop blobs */
+  --blob-1: #b9d8c8;
+  --blob-2: #f2c9a8;
+  --blob-3: #c9d6f2;
+  --blob-4: #efe3c6;
+  --backdrop-base: #eef1ec;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #f3f5f8;
+    --ink-2: #c9cfda;
+    --ink-3: #8d96a7;
+    --hairline: rgb(255 255 255 / 0.09);
+    --glass-fill-top: rgb(40 44 54 / 0.62);
+    --glass-fill-bottom: rgb(22 25 32 / 0.46);
+    --glass-fill-strong: rgb(38 42 52 / 0.82);
+    --glass-edge: rgb(255 255 255 / 0.22);
+    --glass-edge-soft: rgb(255 255 255 / 0.05);
+    --glass-shadow: 0 1px 1px rgb(0 0 0 / 0.2), 0 12px 32px -8px rgb(0 0 0 / 0.5), 0 40px 80px -24px rgb(0 0 0 / 0.55);
+    --specular: rgb(255 255 255 / 0.35);
+    --accent: #7cc7ab;
+    --accent-2: #9bd9c1;
+    --accent-soft: rgb(124 199 171 / 0.16);
+    --accent-ink: #0d1a15;
+    --plan-paper: rgb(24 27 34 / 0.66);
+    --plan-grid: rgb(255 255 255 / 0.05);
+    --plan-wall: #e7ebf1;
+    --plan-base: #2d3f38;
+    --plan-base-stroke: #7cae9b;
+    --plan-tall: #3a5449;
+    --plan-appliance: #2a2f3a;
+    --plan-appliance-stroke: #9aa3b5;
+    --plan-island: #4a3f33;
+    --plan-island-stroke: #c7a784;
+    --plan-wallunit: #9bd9c1;
+    --plan-dim: #8d96a7;
+    --blob-1: #1f4d40;
+    --blob-2: #5a3a2a;
+    --blob-3: #27335a;
+    --blob-4: #3f3a24;
+    --backdrop-base: #0d1014;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --ink: #f3f5f8;
+  --ink-2: #c9cfda;
+  --ink-3: #8d96a7;
+  --hairline: rgb(255 255 255 / 0.09);
+  --glass-fill-top: rgb(40 44 54 / 0.62);
+  --glass-fill-bottom: rgb(22 25 32 / 0.46);
+  --glass-fill-strong: rgb(38 42 52 / 0.82);
+  --glass-edge: rgb(255 255 255 / 0.22);
+  --glass-edge-soft: rgb(255 255 255 / 0.05);
+  --glass-shadow: 0 1px 1px rgb(0 0 0 / 0.2), 0 12px 32px -8px rgb(0 0 0 / 0.5), 0 40px 80px -24px rgb(0 0 0 / 0.55);
+  --specular: rgb(255 255 255 / 0.35);
+  --accent: #7cc7ab;
+  --accent-2: #9bd9c1;
+  --accent-soft: rgb(124 199 171 / 0.16);
+  --accent-ink: #0d1a15;
+  --plan-paper: rgb(24 27 34 / 0.66);
+  --plan-grid: rgb(255 255 255 / 0.05);
+  --plan-wall: #e7ebf1;
+  --plan-base: #2d3f38;
+  --plan-base-stroke: #7cae9b;
+  --plan-tall: #3a5449;
+  --plan-appliance: #2a2f3a;
+  --plan-appliance-stroke: #9aa3b5;
+  --plan-island: #4a3f33;
+  --plan-island-stroke: #c7a784;
+  --plan-wallunit: #9bd9c1;
+  --plan-dim: #8d96a7;
+  --blob-1: #1f4d40;
+  --blob-2: #5a3a2a;
+  --blob-3: #27335a;
+  --blob-4: #3f3a24;
+  --backdrop-base: #0d1014;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-ui);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-hairline: var(--hairline);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+  --color-info: var(--info);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--backdrop-base);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.005em;
+}
+
+@layer components {
+/* ---------------------------------------------------------------------------
+   Liquid Glass material
+   ------------------------------------------------------------------------- */
+.glass {
+  --mx: 50%;
+  --my: 0%;
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(180deg, var(--glass-fill-top), var(--glass-fill-bottom));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-edge),
+    inset 0 -1px 0 0 var(--glass-edge-soft),
+    var(--glass-shadow);
+}
+
+/* Gradient rim light: a 1px stroke that is brightest at the top-left. */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    150deg,
+    var(--glass-edge) 0%,
+    var(--glass-edge-soft) 38%,
+    transparent 60%,
+    var(--glass-edge-soft) 85%,
+    var(--glass-edge) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Pointer-following specular highlight. */
+.glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(420px circle at var(--mx) var(--my), var(--specular), transparent 42%);
+  opacity: 0.18;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+  transition: opacity 400ms ease;
+  z-index: 0;
+}
+.glass:hover::after {
+  opacity: 0.42;
+}
+
+.glass > * {
+  position: relative;
+  z-index: 2;
+}
+
+.glass-strong {
+  background: linear-gradient(180deg, var(--glass-fill-strong), var(--glass-fill-top));
+}
+
+/* Real refraction on Chromium (backdrop-filter with an SVG displacement map). */
+:root[data-lens="on"] .glass-lens {
+  -webkit-backdrop-filter: blur(6px) url(#liquid-lens) blur(14px) saturate(var(--glass-sat));
+  backdrop-filter: blur(6px) url(#liquid-lens) blur(14px) saturate(var(--glass-sat));
+}
+
+/* Tinted glass (user bubbles, primary buttons). */
+.glass-tint {
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--accent) 88%, white 12%),
+    color-mix(in oklab, var(--accent) 96%, black 4%)
+  );
+  color: var(--accent-ink);
+  box-shadow:
+    inset 0 1px 0 0 rgb(255 255 255 / 0.35),
+    inset 0 -1px 0 0 rgb(0 0 0 / 0.12),
+    0 8px 20px -8px color-mix(in oklab, var(--accent) 70%, transparent);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-strong {
+    background: var(--glass-fill-strong);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Backdrop
+   ------------------------------------------------------------------------- */
+.backdrop-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  opacity: 0.85;
+  will-change: transform;
+}
+
+@keyframes drift-a {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(8vw, 6vh, 0) scale(1.12); }
+}
+@keyframes drift-b {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1.05); }
+  50% { transform: translate3d(-7vw, -5vh, 0) scale(0.92); }
+}
+@keyframes drift-c {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(0.95); }
+  50% { transform: translate3d(-4vw, 8vh, 0) scale(1.1); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.shimmer-text {
+  background: linear-gradient(90deg, var(--ink-3) 0%, var(--ink) 45%, var(--ink-3) 90%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 2.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop-blob,
+  .shimmer-text {
+    animation: none !important;
+  }
+}
+
+}
+
+/* Thin, unobtrusive scrollbars inside glass panels. */
+.scroll-soft {
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline) transparent;
+}
+
+::selection {
+  background: var(--accent-soft);
+}

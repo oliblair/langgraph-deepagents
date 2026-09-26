@@ -1,0 +1,51 @@
+{
+  "_note": "Mock UK price book (GBP, ex VAT) for the proof of concept.",
+  "vat_rate": 0.2,
+  "standard_widths": [150, 300, 400, 450, 500, 600, 800, 1000, 1200],
+  "units": {
+    "base": {"fixed": 90, "per_mm": 0.22, "label": "Base cupboard"},
+    "drawer": {"fixed": 160, "per_mm": 0.38, "label": "Drawer pack (3 soft-close)"},
+    "sink_base": {"fixed": 100, "per_mm": 0.2, "label": "Sink base unit"},
+    "corner_base": {"fixed": 210, "per_mm": 0.25, "label": "Corner base with carousel"},
+    "hob_base": {"fixed": 150, "per_mm": 0.3, "label": "Hob base (pan drawers / oven housing)"},
+    "appliance": {"fixed": 35, "per_mm": 0.08, "label": "Appliance door & plinth kit"},
+    "tall": {"fixed": 260, "per_mm": 0.45, "label": "Tall larder with internal drawers"},
+    "tall_housing": {"fixed": 240, "per_mm": 0.35, "label": "Tall appliance housing"},
+    "wall": {"fixed": 70, "per_mm": 0.18, "label": "Wall cupboard"},
+    "extractor": {"fixed": 0, "per_mm": 0, "label": "Extractor (appliance only)"},
+    "filler": {"fixed": 25, "per_mm": 0.1, "label": "Filler / end panel"},
+    "island": {"fixed": 450, "per_mm": 0.75, "label": "Island carcass run (both sides)"}
+  },
+  "door_ranges": {
+    "Linea Handleless Matt": {"tier": "value", "multiplier": 1.0, "description": "J-pull handleless matt lacquer, 12 colours"},
+    "Harlow Shaker": {"tier": "mid", "multiplier": 1.35, "description": "Painted in-frame-look Shaker, 24 colours"},
+    "Soho Gloss": {"tier": "mid", "multiplier": 1.25, "description": "High gloss handleless"},
+    "Oakwood Veneer": {"tier": "premium", "multiplier": 1.7, "description": "Real oak veneer slab doors"},
+    "Atelier In-frame": {"tier": "premium", "multiplier": 2.1, "description": "Solid timber true in-frame, hand painted"}
+  },
+  "worktops": {
+    "Laminate": {"tier": "value", "per_m2": 110, "description": "38mm square-edge laminate"},
+    "Solid Oak": {"tier": "mid", "per_m2": 290, "description": "40mm full-stave oak, oiled"},
+    "Quartz": {"tier": "mid", "per_m2": 460, "description": "20mm engineered quartz, templated"},
+    "Granite": {"tier": "premium", "per_m2": 540, "description": "30mm polished granite"},
+    "Sintered Stone": {"tier": "premium", "per_m2": 620, "description": "12mm sintered stone, ultra thin"}
+  },
+  "worktop_depth": 620,
+  "island_overhang": 300,
+  "labour": {
+    "fit_per_unit": 85,
+    "worktop_fit_per_m": 45,
+    "appliance_install_each": 60,
+    "electrics_first_fix": 480,
+    "plumbing": 360,
+    "gas_connection": 180,
+    "ducting": 220,
+    "removal_and_disposal": 450,
+    "project_management_rate": 0.08
+  },
+  "tiers": {
+    "good": {"door_range": "Linea Handleless Matt", "worktop": "Laminate"},
+    "better": {"door_range": "Harlow Shaker", "worktop": "Quartz"},
+    "best": {"door_range": "Atelier In-frame", "worktop": "Sintered Stone"}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "kitchen_designer": "kitchen.graph:make_graph"
+  },
+  "env": ".env",
+  "python_version": "3.11"
+}
