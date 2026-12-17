@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Kit · Kitchen Studio",
+  title: "Chat Driven Kitchen Designer",
   description: "Design your kitchen by chatting with a team of AI specialists.",
 };
 

@@ -67,7 +67,7 @@ function Toolbar({ view, onView, onNew, title }: { view: View; onView: (v: View)
           <PanelsTopLeft className="h-[18px] w-[18px]" />
         </span>
         <div className="min-w-0 leading-tight">
-          <div className="text-[14px] font-semibold tracking-tight">Kit · Kitchen Studio</div>
+          <div className="text-[14px] font-semibold tracking-tight">Chat Driven Kitchen Designer</div>
           <div className="truncate text-[11.5px] text-ink-3">{title}</div>
         </div>
       </div>
