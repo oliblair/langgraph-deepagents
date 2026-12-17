@@ -1,4 +1,4 @@
-# Kit · Kitchen Studio
+# Chat Driven Kitchen Designer
 
 A proof of concept for a chat-driven kitchen designer. The backend is a LangGraph
 [deepagents](https://github.com/langchain-ai/deepagents) orchestrator with five specialist sub-agents:
