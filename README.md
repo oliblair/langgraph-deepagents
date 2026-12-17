@@ -42,3 +42,7 @@ See [docs/PLAN.md](docs/PLAN.md) for the architecture and roadmap.
 make test   # domain unit tests + graph tests with scripted models
 make lint
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). The appliance catalogue and price book are fictitious sample data.
